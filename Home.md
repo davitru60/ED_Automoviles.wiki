@@ -1,1 +1,1 @@
-Welcome to the ED_Automoviles wiki!
+Bienvenidos al Wiki de este repositorio de GitHub
