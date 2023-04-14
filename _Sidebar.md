@@ -1,10 +1,7 @@
 # Wiki
 
+## Inicio
 * [Inicio](https://github.com/davitru60/ED_Automoviles/wiki/)
-
-**Manual de usuario**
-* [Manual de usuario]
-
 
 ## Manual de usuario 📖
 * [Manual de usuario](https://github.com/davitru60/ED_Automoviles/wiki/Manual-de-usuario)
