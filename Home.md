@@ -20,3 +20,5 @@ El proyecto se centra en la creación de una base de datos para un concesionario
 **Clientes**: La base de datos debe permitir registrar los datos de los clientes, incluyendo el nombre, apellido, correo electrónico y número de teléfono.
 
 **Ventas**: La base de datos debe permitir registrar las ventas realizadas, incluyendo el automóvil vendido, el cliente que realizó la compra, la fecha de la venta y el precio de venta.
+
+A continuación se pasa a detallar la estructura de la base de datos
