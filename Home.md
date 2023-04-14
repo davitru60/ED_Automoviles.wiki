@@ -13,7 +13,7 @@ Otro objetivo importante es aprender cómo realizar tareas de refactorización e
 Finalmente, el proyecto tiene como objetivo enseñar la importancia de las pruebas unitarias en el proceso de desarrollo de software. Las pruebas unitarias son esenciales para garantizar que el software se comporta de la manera esperada y que no se produzcan errores o bugs en el futuro.
 
 ## Manual de usuario
-* [Manual de usuario]
+* [Manual de usuario](https://github.com/davitru60/ED_Automoviles/wiki/Manual-de-usuario)
 
 ## Documentación técnica
 * [Especificaciones técnicas](https://github.com/davitru60/ED_Automoviles/wiki/Especificaciones-t%C3%A9cnicas)
