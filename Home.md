@@ -1,9 +1,9 @@
-# Bienvenidos al Wiki de este repositorio de GitHub
+# Bienvenidos al Wiki de este repositorio de GitHub 😀
 Este espacio está diseñado para ayudar a los usuarios a familiarizarse con nuestro repositorio de código, ofreciendo información detallada sobre su estructura y funcionalidades
 
 En el Wiki podrás encontrar una descripción detallada sobre el proyecto, así como una guía paso a paso para su instalación y configuración. 
 
-## Objetivos del proyecto
+## Objetivos del proyecto 🤔
 El objetivo principal de este proyecto es aprender a trabajar de manera colaborativa utilizando la plataforma GitHub. A través del uso de esta plataforma, se busca fomentar la colaboración y el trabajo en equipo en la creación de software.
 
 Uno de los principales enfoques del proyecto es aprender a cómo utilizar las diferentes características de GitHub, como la creación de ramas, el uso de commits y los merge, y la colaboración en la resolución de conflictos. Estas habilidades son esenciales para cualquier desarrollador que trabaje en un proyecto de software en equipo.
@@ -12,10 +12,10 @@ Otro objetivo importante es aprender cómo realizar tareas de refactorización e
 
 Finalmente, el proyecto tiene como objetivo enseñar la importancia de las pruebas unitarias en el proceso de desarrollo de software. Las pruebas unitarias son esenciales para garantizar que el software se comporta de la manera esperada y que no se produzcan errores o bugs en el futuro.
 
-## Manual de usuario
+## Manual de usuario 📖
 * [Manual de usuario](https://github.com/davitru60/ED_Automoviles/wiki/Manual-de-usuario)
 
-## Documentación técnica
+## Documentación técnica 🛠
 * [Especificaciones técnicas](https://github.com/davitru60/ED_Automoviles/wiki/Especificaciones-t%C3%A9cnicas)
 * [Arquitectura del sistema](https://github.com/davitru60/ED_Automoviles/wiki/Arquitectura-del-sistema)
 * [Diseño de bases de datos](https://github.com/davitru60/ED_Automoviles/wiki/Dise%C3%B1o-de-base-de-datos)
