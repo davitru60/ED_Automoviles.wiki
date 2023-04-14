@@ -23,7 +23,7 @@ Se desea desarrollar una base de datos para un concesionario de automóviles que
 **Ventas**: La base de datos debe permitir registrar las ventas realizadas, incluyendo el automóvil vendido, el cliente que realizó la compra, la fecha de la venta y el precio de venta.
 
 ## Documentación técnica
-* [Especificaciones técnicas](https://github.com/davitru60/ED_Automoviles/wiki/Especificaciones-t%C3%A9cnicas
+* [Especificaciones técnicas](https://github.com/davitru60/ED_Automoviles/wiki/Especificaciones-t%C3%A9cnicas)
 * [Arquitectura del sistema]
 * [Diseño de bases de datos]
 
