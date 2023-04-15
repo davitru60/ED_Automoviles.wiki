@@ -12,15 +12,12 @@ La clase `AutomovilFuncionalidades` tiene métodos para realizar diversas operac
 
 - `insertarAutomovil`: Lee un archivo de texto que contiene información sobre automóviles y llama al método comprobarInsercionAutomovil para insertar cada uno de ellos en la base de datos.
 
-- `comprobarInsercionAutomovil`: Inserta un objeto Automovil en la base de datos y muestra un mensaje de éxito o fracaso en consecuencia.
-
 - `obtenerAutomovilesPorRangoDePrecio`: Pide al usuario que ingrese un rango de precios y llama al método comprobarRangoDePrecios para verificar que el rango ingresado sea válido. Luego llama al método obtenerAutomovilPorRangoDePrecio de la clase AutomovilImpDAO para obtener todos los automóviles de la base de datos que se encuentren en el rango de precios especificado y llama al método comprobarExistenciaAutomoviles para verificar si se han obtenido resultados de la base de datos.
 
 - `obtenerAutomovilesPorMarca`: Pide al usuario que ingrese una marca y llama al método obtenerAutomovilesPorMarca de la clase AutomovilImpDAO para obtener todos los automóviles de la base de datos que corresponden a esa marca y llama al método comprobarExistenciaAutomoviles para verificar si se han obtenido resultados de la base de datos.
 
 - `obtenerTodosLosAutomoviles`: Llama al método obtenerTodosLosAutomoviles de la clase AutomovilImpDAO para obtener todos los automóviles de la base de datos y llama al método comprobarExistenciaAutomoviles para verificar si se han obtenido resultados de la base de datos.
 
-- `comprobarRangoDePrecios`: Pide al usuario que ingrese un rango de precios y verifica si el límite inferior es menor o igual que el límite superior. Retorna un objeto Pair con los límites del rango de precios ingresado.
 
 ### Cliente
 - `buscarCliente`: Esta función solicita al usuario que ingrese el identificador del cliente y utiliza el método "buscarCliente" de la clase "ClienteImpDAO" para buscar el cliente correspondiente en el sistema.
