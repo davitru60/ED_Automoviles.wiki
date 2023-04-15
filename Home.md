@@ -1,7 +1,7 @@
 # Bienvenidos a la Wiki de este repositorio de GitHub 😀
 Este espacio está diseñado para ayudar a los usuarios a familiarizarse con nuestro repositorio de código, ofreciendo información detallada sobre su estructura y funcionalidades
 
-En el Wiki podrás encontrar una descripción detallada sobre el proyecto, así como una guía paso a paso para su instalación y configuración. 
+En la Wiki podrás encontrar una descripción detallada sobre el proyecto, así como una guía paso a paso para su instalación y configuración. 
 
 ## Objetivos del proyecto 🤔
 El objetivo principal de este proyecto es aprender a trabajar de manera colaborativa utilizando la plataforma GitHub. A través del uso de esta plataforma, se busca fomentar la colaboración y el trabajo en equipo en la creación de software.
