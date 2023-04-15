@@ -8,7 +8,7 @@ El objetivo principal de este proyecto es aprender a trabajar de manera colabora
 
 Uno de los principales enfoques del proyecto es aprender a cómo utilizar las diferentes características de GitHub, como la creación de ramas, el uso de commits y los merge, y la colaboración en la resolución de conflictos. Estas habilidades son esenciales para cualquier desarrollador que trabaje en un proyecto de software en equipo.
 
-Otro objetivo importante es aprender cómo realizar tareas de refactorización en nuestro código. La refactorización es una técnica para mejorar la calidad del código existente sin cambiar su comportamiento externo. La refactorización puede ayudar a mejorar la legibilidad, la mantenibilidad y la escalabilidad del código.
+Otro objetivo importante es aprender a cómo realizar tareas de refactorización en nuestro código. La refactorización es una técnica para mejorar la calidad del código existente sin cambiar su comportamiento externo. La refactorización puede ayudar a mejorar la legibilidad, la mantenibilidad y la escalabilidad del código.
 
 Finalmente, el proyecto tiene como objetivo enseñar la importancia de las pruebas unitarias en el proceso de desarrollo de software. Las pruebas unitarias son esenciales para garantizar que el software se comporta de la manera esperada y que no se produzcan errores o bugs en el futuro.
 
