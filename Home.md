@@ -13,7 +13,16 @@ Otro objetivo importante es aprender a cómo realizar tareas de refactorización
 Finalmente, el proyecto tiene como objetivo enseñar la importancia de las pruebas unitarias en el proceso de desarrollo de software. Las pruebas unitarias son esenciales para garantizar que el software se comporta de la manera esperada y que no se produzcan errores o bugs en el futuro.
 
 ## Organización en Trello
+Trello es una herramienta de gestión de proyectos en línea que utiliza un sistema de tableros, listas y tarjetas para organizar y visualizar tareas y proyectos. Trello es muy popular debido a su interfaz intuitiva y su facilidad de uso, lo que lo hace ideal tanto para proyectos personales como para equipos de trabajo.
+
+En Trello, los proyectos se dividen en tableros, que pueden representar un proyecto, un equipo o una categoría de trabajo. Dentro de cada tablero, se crean listas que representan etapas o fases de un proyecto, y las tarjetas se utilizan para representar tareas, proyectos o ideas individuales.
+
+Las tarjetas en Trello pueden ser movidas de una lista a otra a medida que se van completando o cambiando de estado, y también pueden ser asignadas a un miembro del equipo responsable de su realización.
+
 ![Trello-1](https://user-images.githubusercontent.com/84265707/233022408-695d13de-39fc-4795-9fdc-3d56880387c5.png)
+
+![image](https://user-images.githubusercontent.com/84265707/233022610-d97b171a-6e9c-4e46-b10d-72c245d176d4.png)
+
 
 ## Manual de usuario 📖
 * [Manual de usuario](https://github.com/davitru60/ED_Automoviles/wiki/Manual-de-usuario)
