@@ -148,7 +148,7 @@ Nuestras tablas se ven de la siguiente manera:
 ![Captura de pantalla 2023-04-17 101337](https://user-images.githubusercontent.com/122600259/232425464-2000ed25-28b7-42a7-9f7b-2cc7d7ebf9b7.png)
 ![Captura de pantalla 2023-04-17 101405](https://user-images.githubusercontent.com/122600259/232425600-e876ae32-3062-4d70-8dd3-b55bfb8667b1.png)
 
-Desde Xampp, podemos ver el esquema ER de dichas tablas con la conexión entre ellas mediante foráneas explicado anteriormente. Esto se hace desde la opción en la barra superior ""
+Desde Xampp, podemos ver el esquema ER de dichas tablas con la conexión entre ellas mediante foráneas explicado anteriormente. Esto se hace desde la opción en la barra superior "Diseñador".
 
 ![Captura de pantalla 2023-04-19 100625](https://user-images.githubusercontent.com/122600259/233026886-7cdcf054-2959-4c9b-b8fa-8391ef8836d9.png)
 
