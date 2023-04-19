@@ -148,7 +148,38 @@ Nuestras tablas se ven de la siguiente manera:
 ![Captura de pantalla 2023-04-17 101337](https://user-images.githubusercontent.com/122600259/232425464-2000ed25-28b7-42a7-9f7b-2cc7d7ebf9b7.png)
 ![Captura de pantalla 2023-04-17 101405](https://user-images.githubusercontent.com/122600259/232425600-e876ae32-3062-4d70-8dd3-b55bfb8667b1.png)
 
-## Conectividad del programa con la base de datos
+Desde Xampp, podemos ver el esquema ER de dichas tablas con la conexión entre ellas mediante foráneas explicado anteriormente. Esto se hace desde la opción en la barra superior ""
 
-Para poder conectar nuestro programa con la base de datos, tendremos que 
-(...) 
+![Captura de pantalla 2023-04-19 100625](https://user-images.githubusercontent.com/122600259/233026886-7cdcf054-2959-4c9b-b8fa-8391ef8836d9.png)
+
+
+## CONECTIVIDAD DEL PROGRAMA CON LA BBDD
+
+Para poder hacer esto, hay que realizar dos procedimientos: implementar el conector y  crear una clase de Conexion BD
+
+### IMPLEMENTACIÓN CONECTOR 
+
+Hay que instalar el conector MySQL desde la página oficial en este link: https://dev.mysql.com/downloads/connector/j/
+
+Después, en el proyecto deseado, seleccionamos en la parte superior File > Project Structure > Module > Dependencies. Ahí, seleccionamos + y seleccionamos la opción "JARs or directories...". Buscamos donde tengamos instalado el conector y guardamos los cambios. 
+
+![Captura de pantalla 2023-04-19 102935](https://user-images.githubusercontent.com/122600259/233025527-f0ca97f3-4020-41f0-adaf-f27ba1ba4029.png)
+![Captura de pantalla 2023-04-19 103346](https://user-images.githubusercontent.com/122600259/233025600-9ca37c9e-d007-4510-8844-9064df6b3e3f.png)
+
+### EXPLICACIÓN CLASE CONEXION BD
+
+En esta clase, tenemos las siguientes partes: 
+
+- Enlace al conector. 
+
+- Enlace a la base de datos. 
+
+- Usuario desde las que nos conectamos. 
+
+- Contraseña de dicho usuario. 
+
+- Funciones de conexión a la base de datos, desconexión e implementación de SQL desde código con el getStatement y getPreparedStatement. 
+
+![Captura de pantalla 2023-04-19 105225](https://user-images.githubusercontent.com/122600259/233026356-24619fe1-8d11-4722-b017-1e5a30434908.png)
+![Captura de pantalla 2023-04-19 105252](https://user-images.githubusercontent.com/122600259/233026387-c91f5de9-91c2-47c3-8efa-11dc10fbf59c.png)
+
