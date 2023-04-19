@@ -13,6 +13,7 @@ Otro objetivo importante es aprender a cómo realizar tareas de refactorización
 Finalmente, el proyecto tiene como objetivo enseñar la importancia de las pruebas unitarias en el proceso de desarrollo de software. Las pruebas unitarias son esenciales para garantizar que el software se comporta de la manera esperada y que no se produzcan errores o bugs en el futuro.
 
 ## Organización en Trello
+![Trello-1](https://user-images.githubusercontent.com/84265707/233022408-695d13de-39fc-4795-9fdc-3d56880387c5.png)
 
 ## Manual de usuario 📖
 * [Manual de usuario](https://github.com/davitru60/ED_Automoviles/wiki/Manual-de-usuario)
