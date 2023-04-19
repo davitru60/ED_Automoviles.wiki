@@ -23,7 +23,7 @@ Iniciamos los servidores de Apache y MySQL anteriormente mencionados, que son lo
 
 ## EXPLICACIÓN DE LA BBDD
 
-Para podernos conectar a nuestra base de datos, teniendo conectados los servidores anteriormente mencionados y cerciorándonos de que disponemos de conectividad a internet, buscamos localhost en cualquier buscador. Tendrá que aparecernos la siguiente página: 
+Para podernos conectar a nuestra base de datos, teniendo conectados los servidores anteriormente mencionados buscamos localhost en cualquier buscador. Tendrá que aparecernos la siguiente página: 
 
 ![Captura de pantalla 2023-04-17 094232](https://user-images.githubusercontent.com/122600259/232418333-b6ad5e7d-fbac-4d5b-ae36-ad8b20716419.png)
 
