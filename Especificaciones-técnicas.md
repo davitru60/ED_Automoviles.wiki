@@ -12,4 +12,4 @@ Se desea desarrollar una base de datos para un concesionario de automóviles que
 ## Herramientas empleadas
 * Entorno de desarrollo: Intellij IDEA
 * Lenguaje de programación: Kotlin
-* Sistema Gestor de Bases : MySQL alojado en XAMPP
+* Sistema Gestor de Bases de Datos: MySQL alojado en XAMPP
