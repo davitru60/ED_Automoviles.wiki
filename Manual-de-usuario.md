@@ -8,6 +8,7 @@ clone https://github.com/davitru60/ED_Automoviles.git
 ## Uso básico de los distintos menús del programa
 ### Automoviles
 La clase `AutomovilFuncionalidades` tiene métodos para realizar diversas operaciones en la base de datos, como insertar automóviles, obtener automóviles por rango de precio, obtener automóviles por marca y obtener todos los automóviles. También tiene métodos auxiliares para comprobar si se han obtenido resultados de la base de datos y para verificar el rango de precios.
+
 ![image](https://user-images.githubusercontent.com/119050022/233013893-c17944c6-7f35-4397-9d9f-5af48c366798.png)
 
 
@@ -21,6 +22,10 @@ La clase `AutomovilFuncionalidades` tiene métodos para realizar diversas operac
 
 
 ### Cliente
+
+![image](https://user-images.githubusercontent.com/119050022/233016577-32334208-ddaf-470c-86fb-ce51c45f7e31.png)
+
+
 - `buscarCliente`: Esta función solicita al usuario que ingrese el identificador del cliente y utiliza el método "buscarCliente" de la clase "ClienteImpDAO" para buscar el cliente correspondiente en el sistema.
 
 - `verClientes`: Esta función obtiene la lista de todos los clientes registrados en el sistema utilizando el método "verListaCliente" de la clase "ClienteImpDAO" y luego llama al método "comprobarExistenciaClientes" para mostrar los clientes en pantalla.
@@ -33,6 +38,9 @@ La clase `AutomovilFuncionalidades` tiene métodos para realizar diversas operac
 
 ### Ventas
 La clase utiliza una instancia de la clase VentaImpDAO del paquete dao para realizar operaciones de base de datos relacionadas con las ventas. También utiliza la clase Venta del paquete entidades para representar objetos de ventas.
+
+![image](https://user-images.githubusercontent.com/119050022/233016721-5b3b26f0-9885-415c-95ad-ab27471d63a0.png)
+
 
 La clase VentasFuncionalidades define cinco funciones públicas:
 
