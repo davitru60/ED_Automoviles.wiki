@@ -10,3 +10,6 @@ Se desea desarrollar una base de datos para un concesionario de automóviles que
 **Ventas**: La base de datos debe permitir registrar las ventas realizadas, incluyendo el automóvil vendido, el cliente que realizó la compra, la fecha de la venta y el precio de venta.
 
 ## Herramientas empleadas
+* Entorno de desarrollo: Intellij IDEA
+* Lenguaje de programación: Kotlin
+* Sistema Gestor de Bases : MySQL alojado en XAMPP
