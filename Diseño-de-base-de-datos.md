@@ -1,10 +1,10 @@
-## Introducción
+## INTRODUCCIÓN
 
 
 Para nuestra base de datos, nosotros hemos utilizado la aplicación Xampp. Esta viene incorporada de dos partes, la aplicación y la página web. Además, nuestra base de datos está hecha en SQL Maria DB.
 
 
-## Proceso de instalación
+## PROCESO DE INSTALACIÓN 
 
 
 Para utilizar la aplicación, la tendremos que tener previamente instalada desde la página oficial: https://www.apachefriends.org/es/index.html
@@ -21,7 +21,7 @@ Ahí, seleccionamos la versión que deseamos y seguimos el proceso de instalaci�
 Iniciamos los servidores de Apache y MySQL anteriormente mencionados, que son los que necesitamos para conectar la base de datos con el SQL y el programa. 
 
 
-## Explicación de la BBDD
+## EXPLICACIÓN DE LA BBDD
 
 Para podernos conectar a nuestra base de datos, teniendo conectados los servidores anteriormente mencionados y cerciorándonos de que disponemos de conectividad a internet, buscamos localhost en cualquier buscador. Tendrá que aparecernos la siguiente página: 
 
@@ -29,7 +29,7 @@ Para podernos conectar a nuestra base de datos, teniendo conectados los servidor
 
 Ahí, tendremos que seleccionar la opción superior derecha "phpMyAdmin". Esta nos redirigirá a nuestra base de datos. 
 
-### ¿Cómo funciona?
+### ¿CÓMO FUNCIONA?
 
 En el lateral izquierdo aparecen nuestras bases de datos, archivos de configuración para que funcione el programa y una opción llamada "Nueva" para crear bases de datos. Es importante no borrar los archivos de configuración, de lo contrario nos dejará de funcionar el programa y tendremos que realizar nuevamente el proceso de instalación. Si seleccionamos "Nueva" nos redirigirá a una página donde nos mostrará nuestras bases de datos y una opción para crear más bases de datos. Solamente tendríamos que escribir el nombre que queramos y hacer click en "Crear" y ya se generaría, apareciendo en el lateral izquierdo. 
 
@@ -39,6 +39,7 @@ Para poder generar las tablas de la base de datos, seleccionamos la que queramos
 
 ![Captura de pantalla 2023-04-17 095442](https://user-images.githubusercontent.com/122600259/232421074-74ff947b-cd1f-4c29-82b9-fb506a07cd6b.png)
 
+Otra opción para crear la BBDD es seleccionar la opción superior "Importar", donde nos llevará a nuestro buscador de archivos donde seleccionaremos el SQL con dicho script, y todo se genera automáticamente. 
 
 Nuestra base de datos es de automóviles, y consta de 3 tablas, que son automóviles, clientes y ventas. 
 
