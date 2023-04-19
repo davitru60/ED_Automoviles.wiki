@@ -8,6 +8,7 @@ clone https://github.com/davitru60/ED_Automoviles.git
 ## Uso básico de los distintos menús del programa
 ### Automoviles
 La clase `AutomovilFuncionalidades` tiene métodos para realizar diversas operaciones en la base de datos, como insertar automóviles, obtener automóviles por rango de precio, obtener automóviles por marca y obtener todos los automóviles. También tiene métodos auxiliares para comprobar si se han obtenido resultados de la base de datos y para verificar el rango de precios.
+![image](https://user-images.githubusercontent.com/119050022/233013893-c17944c6-7f35-4397-9d9f-5af48c366798.png)
 
 
 - `insertarAutomovil`: Lee un archivo de texto que contiene información sobre automóviles y llama al método comprobarInsercionAutomovil para insertar cada uno de ellos en la base de datos.
