@@ -51,6 +51,7 @@ La tabla ventas consta de un ID como clave primaria, el ID del coche comprado, e
 
 También hemos realizado algunos inserts en la base de datos para que contuviese datos para empezar. 
 
+```SQL
 SQL: 
 
 CREATE TABLE automoviles (
@@ -135,7 +136,7 @@ INSERT INTO ventas (automovil_id, cliente_id, fecha, precio_venta) VALUES (3, 3,
 INSERT INTO ventas (automovil_id, cliente_id, fecha, precio_venta) VALUES (4, 4, '2022-04-20', 17000.00);
 
 INSERT INTO ventas (automovil_id, cliente_id, fecha, precio_venta) VALUES (5, 5, '2022-05-25',20000.00);
-***
+```
 
 
 
